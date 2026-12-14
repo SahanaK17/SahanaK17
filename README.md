@@ -21,10 +21,10 @@ I turn raw data into working AI systems. I hold an **M.Tech in Artificial Intell
 | [**Sign Language Recognition & Voice Conversion**](https://github.com/SahanaK17/hand-gesture-recognition) | Real-time gesture to text to speech. **Best Project award** | CNN, MediaPipe, OpenCV |
 
 ## Tech
-**Languages:** Python · SQL · C# · JavaScript
+**Languages:** Python · SQL · C# · JavaScript · TypeScript
 **Data engineering:** PySpark · Delta Lake · Medallion architecture · dimensional modeling · data quality validation · PostgreSQL · Redis
 **ML & CV:** PyTorch · TensorFlow · YOLOv8 · EfficientNet · Hugging Face Transformers · LightGBM · SHAP
-**Backend & tools:** FastAPI · REST APIs · Docker Compose · Pytest · Git · Power BI · Roboflow · Gemini API
+**Backend & tools:** FastAPI · REST APIs · React · Docker Compose · Pytest · Git · Power BI · Roboflow · Gemini API
 
 ## Experience
 **Intern, Silo Fortune** (Sep 2025 – Mar 2026), agri-tech product Kissan Sampurna: multilingual (Kannada/English) chatbot improvements, PDF extraction, YOLOv8 crop-disease dataset and model work, and a FastAPI resume-parser API with OCR.
